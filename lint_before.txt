@@ -1,0 +1,44 @@
+connect4_original.py:1:1: F401 'os' imported but unused
+connect4_original.py:1:10: E401 multiple imports on one line
+connect4_original.py:2:1: F401 'random' imported but unused
+connect4_original.py:7:13: E231 missing whitespace after ':'
+connect4_original.py:7:29: E231 missing whitespace after ':'
+connect4_original.py:8:14: E231 missing whitespace after ':'
+connect4_original.py:8:21: E231 missing whitespace after ':'
+connect4_original.py:8:31: E231 missing whitespace after ':'
+connect4_original.py:13:1: E302 expected 2 blank lines, found 1
+connect4_original.py:19:1: E302 expected 2 blank lines, found 1
+connect4_original.py:30:1: E302 expected 2 blank lines, found 1
+connect4_original.py:34:27: E225 missing whitespace around operator
+connect4_original.py:34:48: E225 missing whitespace around operator
+connect4_original.py:34:69: E225 missing whitespace around operator
+connect4_original.py:34:80: E501 line too long (93 > 79 characters)
+connect4_original.py:34:90: E225 missing whitespace around operator
+connect4_original.py:39:27: E225 missing whitespace around operator
+connect4_original.py:39:48: E225 missing whitespace around operator
+connect4_original.py:39:69: E225 missing whitespace around operator
+connect4_original.py:39:80: E501 line too long (93 > 79 characters)
+connect4_original.py:39:90: E225 missing whitespace around operator
+connect4_original.py:44:27: E225 missing whitespace around operator
+connect4_original.py:44:50: E225 missing whitespace around operator
+connect4_original.py:44:73: E225 missing whitespace around operator
+connect4_original.py:44:80: E501 line too long (99 > 79 characters)
+connect4_original.py:44:96: E225 missing whitespace around operator
+connect4_original.py:47:21: E231 missing whitespace after ','
+connect4_original.py:49:27: E225 missing whitespace around operator
+connect4_original.py:49:50: E225 missing whitespace around operator
+connect4_original.py:49:73: E225 missing whitespace around operator
+connect4_original.py:49:80: E501 line too long (99 > 79 characters)
+connect4_original.py:49:96: E225 missing whitespace around operator
+connect4_original.py:53:1: E302 expected 2 blank lines, found 1
+connect4_original.py:59:1: E302 expected 2 blank lines, found 1
+connect4_original.py:65:80: E501 line too long (102 > 79 characters)
+connect4_original.py:71:13: E722 do not use bare 'except'
+connect4_original.py:81:25: E231 missing whitespace after ','
+connect4_original.py:81:28: E231 missing whitespace after ','
+connect4_original.py:82:27: E225 missing whitespace around operator
+connect4_original.py:83:28: E225 missing whitespace around operator
+connect4_original.py:100:1: E305 expected 2 blank lines after class or function definition, found 1
+connect4_original.py:109:80: E501 line too long (126 > 79 characters)
+connect4_original.py:113:22: E701 multiple statements on one line (colon)
+connect4_original.py:114:9: E701 multiple statements on one line (colon)
